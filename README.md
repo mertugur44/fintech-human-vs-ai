@@ -1,35 +1,35 @@
-# FinTech Devriminde Karar Kimde: İnsan mı Yapay Zeka mı?
+# Who Makes the Decision in the FinTech Revolution: Humans or Artificial Intelligence?
 
-Finans ve teknolojiye olan ilgimi bir araya getirdiğim bu çalışmada, FinTech ekosisteminde finansal kararların insan uzmanlığı mı yoksa yapay zekâ mı tarafından daha etkili şekilde verilebileceğini araştırdım.
+In this study, I brought together my interests in finance and technology to examine whether financial decisions within the FinTech ecosystem can be made more effectively by human experts or artificial intelligence.
 
-Güncel akademik çalışmalar ve sektör raporları üzerinden insan ve yapay zekâyı; veri işleme kapasitesi, hız, belirsizlik altında karar verme, bağlamsal yorumlama, etik sorumluluk ve güvenilirlik gibi başlıklarda karşılaştırdım.
+Based on recent academic studies and industry reports, I compared humans and artificial intelligence across areas such as data processing capacity, speed, decision-making under uncertainty, contextual interpretation, ethical responsibility, and reliability.
 
-## Öne Çıkan Bulgular
+## Key Findings
 
-- Yapay zekâ, yüksek hacimli verilerin hızlı ve tutarlı şekilde işlenmesinde öne çıkıyor.
-- İnsan uzmanlığı, belirsizlik, bağlamsal yorumlama ve etik sorumluluk gerektiren kararlarda daha güçlü kalıyor.
-- Çalışmanın temel sonucu, en dengeli yaklaşımın insan uzmanlığı ile yapay zekânın birlikte kullanıldığı **hibrit karar modelleri** olduğu yönünde.
+- Artificial intelligence stands out in processing large volumes of data quickly and consistently.
+- Human expertise remains stronger in decisions that require contextual interpretation, ethical responsibility, and judgment under uncertainty.
+- The main conclusion of the study is that the most balanced approach is a **hybrid decision-making model** in which human expertise and artificial intelligence are used together.
 
-## Ödül ve Yarışma
+## Award and Competition
 
-Bu çalışma, İstanbul Beykent Üniversitesi İktisat Bölümü tarafından düzenlenen **İktisat Makale Yarışması** kapsamında hazırlandı.
+This study was prepared for the **Economics Article Competition** organized by the Department of Economics at Istanbul Beykent University.
 
-Yarışma kuralları gereği çalışmalar **1.500–3.000 kelime aralığında** hazırlanıyor ve özgünlük, analiz, değerlendirme ve sonuç yapısı üzerinden değerlendiriliyordu.
+According to the competition rules, submissions were required to be **between 1,500 and 3,000 words** and were evaluated based on originality, analysis, discussion, and conclusion structure.
 
-Çalışmam, **“FinTech ve Yapay Zeka Odaklı Ekonomi Çağrı Temel Özel Ödülü”**ne layık görüldü.
+My study received the **“FinTech and Artificial Intelligence-Focused Economy Çağrı Temel Special Award.”**
 
-### Yarışma Sonucu
+### Competition Result
 
-![Makale Yarışması Sonucu](./assets/yarisma-sonucu.png)
+![Article Competition Result](./assets/yarisma-sonucu.png)
 
-### Ödül Belgesi
+### Award Certificate
 
-![Ödül Belgesi](./assets/odul-belgesi.png)
+![Award Certificate](./assets/odul-belgesi.png)
 
-## Makalenin Tamamı
+## Full Article
 
-📄 [Makalenin PDF dosyasını görüntüle](./FinTech_Devriminde_Karar_Kimde.pdf)
+📄 [View the full article as a PDF](./FinTech_Devriminde_Karar_Kimde.pdf)
 
-## Konular
+## Topics
 
-`FinTech` `Yapay Zeka` `Finansal Karar Verme` `İnsan-Yapay Zeka İş Birliği` `Karar Destek Sistemleri` `AI Ethics`
+`FinTech` `Artificial Intelligence` `Financial Decision-Making` `Human-AI Collaboration` `Decision Support Systems` `AI Ethics`
