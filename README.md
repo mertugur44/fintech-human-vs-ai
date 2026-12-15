@@ -1,22 +1,18 @@
 # Who Makes the Decision in the FinTech Revolution: Humans or Artificial Intelligence?
 
-In this study, I brought together my interests in finance and technology to examine whether financial decisions within the FinTech ecosystem can be made more effectively by human experts or artificial intelligence.
+This study examines the effectiveness of human expertise and artificial intelligence in financial decision-making within the FinTech ecosystem.
 
-Based on recent academic studies and industry reports, I compared humans and artificial intelligence across areas such as data processing capacity, speed, decision-making under uncertainty, contextual interpretation, ethical responsibility, and reliability.
+Drawing on academic studies and industry reports, the research compares human and AI-based decision-making across several dimensions, including data processing capacity, speed, contextual interpretation, decision-making under uncertainty, ethical responsibility, and reliability.
 
 ## Key Findings
 
-- Artificial intelligence stands out in processing large volumes of data quickly and consistently.
-- Human expertise remains stronger in decisions that require contextual interpretation, ethical responsibility, and judgment under uncertainty.
-- The main conclusion of the study is that the most balanced approach is a **hybrid decision-making model** in which human expertise and artificial intelligence are used together.
+- Artificial intelligence processes large volumes of financial data quickly and consistently.
+- Human expertise remains important in decisions requiring contextual interpretation, ethical responsibility, and judgment under uncertainty.
+- A **hybrid decision-making model** that combines human expertise with artificial intelligence offers a balanced approach to financial decision-making.
 
 ## Award and Competition
 
-This study was prepared for the **Economics Article Competition** organized by the Department of Economics at Istanbul Beykent University.
-
-According to the competition rules, submissions were required to be **between 1,500 and 3,000 words** and were evaluated based on originality, analysis, discussion, and conclusion structure.
-
-My study received the **“FinTech and Artificial Intelligence-Focused Economy Çağrı Temel Special Award.”**
+The study received the **FinTech and Artificial Intelligence-Focused Economy Çağrı Temel Special Award** at the Economics Article Competition organized by the Department of Economics at Istanbul Beykent University.
 
 ### Competition Result
 
@@ -28,7 +24,7 @@ My study received the **“FinTech and Artificial Intelligence-Focused Economy �
 
 ## Full Article
 
-📄 [View the full article as a PDF](./FinTech_Devriminde_Karar_Kimde.pdf)
+[View the Full Article (PDF)](./FinTech_Devriminde_Karar_Kimde.pdf)
 
 ## Topics
 
